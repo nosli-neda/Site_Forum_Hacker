@@ -1,0 +1,29 @@
+/* Estilos simples para mock forum */
+:root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#ff5c3c;--accent-2:#2dd4bf}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;background:linear-gradient(180deg,#071025 0%,#0b1220 100%);color:#e6eef6}
+.header{padding:20px 24px;border-bottom:1px solid rgba(255,255,255,0.03)}
+.header h1{margin:0;font-size:20px}
+.subtitle{margin:4px 0 0;color:var(--muted);font-size:13px}
+.container{display:flex;gap:24px;padding:28px}
+.forum{align-items:flex-start}
+.thread{display:flex;gap:18px;flex:1}
+.left-col{width:220px;background:rgba(255,255,255,0.02);padding:16px;border-radius:8px}
+.avatar{width:100%;height:auto;border-radius:6px;border:1px solid rgba(255,255,255,0.04);background:#0b1220}
+.user-info{margin-top:10px;color:var(--muted);font-size:13px}
+.username{font-weight:700;color:#ffd76b}
+.role{margin-top:6px;color:#9aa4b2;font-size:13px}
+.stats{margin-top:8px;color:var(--muted);font-size:12px}
+.right-col{flex:1}
+.post{background:var(--card);padding:20px;border-radius:8px;flex:1;max-width:900px}
+.post-title{margin:0 0 8px;font-size:18px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:12px}
+.post-body p{line-height:1.5;color:#dbe9ff}
+.post-body ul{margin:8px 0 12px;padding-left:20px}
+.notice{background:#2b2230;padding:10px;border-left:4px solid var(--accent);display:inline-block}
+.btn{display:inline-block;margin-top:10px;padding:10px 14px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+.post-footer{margin-top:16px;color:var(--muted)}
+.tags span{background:rgba(255,255,255,0.03);padding:4px 8px;margin-right:6px;border-radius:4px;font-size:12px}
+.sidebar{width:260px}
+.sidebar section{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;color:var(--muted)}
+.footer{padding:14px 28px;color:var(--muted);font-size:13px;border-top:1px solid rgba(255,255,255,0.03)}
